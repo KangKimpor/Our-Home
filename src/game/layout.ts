@@ -141,6 +141,7 @@ export const FURNITURE_SLOTS: readonly SlotDef[] = [
       { id: 'oak', label: 'Honey oak', sprite: 'low_oak_coffee_table', height: 160 },
       { id: 'teal', label: 'Painted teal', sprite: 'teal_coffee_table', height: 160 },
       { id: 'walnut', label: 'Warm walnut', sprite: 'walnut_coffee_table', height: 160 },
+      { id: 'rattan', label: 'Woven table', sprite: 'rattan_coffee_table', height: 160 },
     ],
   },
   {
@@ -188,6 +189,13 @@ export const FURNITURE_SLOTS: readonly SlotDef[] = [
         height: 220,
         screenGlow: { x: 35, y: 5, w: 54, h: 38 },
       },
+      {
+        id: 'sage-hutch',
+        label: 'Sage hutch TV',
+        sprite: 'sage_hutch_tv',
+        height: 220,
+        screenGlow: { x: 26, y: 5, w: 49, h: 36 },
+      },
     ],
   },
   {
@@ -203,6 +211,7 @@ export const FURNITURE_SLOTS: readonly SlotDef[] = [
       { id: 'oak', label: 'Oak bookshelf', sprite: 'arched_display_bookshelf', height: 340 },
       { id: 'sage', label: 'Sage bookshelf', sprite: 'sage_display_bookshelf', height: 340 },
       { id: 'walnut', label: 'Walnut shelf', sprite: 'walnut_display_bookshelf', height: 340 },
+      { id: 'curio', label: 'Curio cabinet', sprite: 'cottage_curio_cabinet', height: 340 },
     ],
   },
   {
@@ -218,6 +227,7 @@ export const FURNITURE_SLOTS: readonly SlotDef[] = [
       { id: 'apothecary', label: 'Seed cabinet', sprite: 'seed_drawer_cabinet', height: 210 },
       { id: 'sideboard', label: 'Teal sideboard', sprite: 'cottage_sideboard', height: 215 },
       { id: 'trellis', label: 'Flower trellis', sprite: 'flowering_trellis', height: 255 },
+      { id: 'tea-bar', label: 'Tea bar', sprite: 'cottage_tea_bar', height: 215 },
     ],
   },
   {
@@ -233,6 +243,7 @@ export const FURNITURE_SLOTS: readonly SlotDef[] = [
       { id: 'wingback', label: 'Sage wingback', sprite: 'sage_wingback_chair', height: 205 },
       { id: 'rocking', label: 'Oak rocker', sprite: 'cottage_rocking_chair', height: 208 },
       { id: 'tub', label: 'Plum armchair', sprite: 'plum_tub_armchair', height: 195 },
+      { id: 'quilted', label: 'Terracotta chair', sprite: 'terracotta_quilt_chair', height: 205 },
     ],
   },
   {
@@ -248,6 +259,7 @@ export const FURNITURE_SLOTS: readonly SlotDef[] = [
       { id: 'oak-end', label: 'Tea end table', sprite: 'oak_end_table', height: 155 },
       { id: 'record-stand', label: 'Record stand', sprite: 'vinyl_record_stand', height: 162 },
       { id: 'candle-table', label: 'Candle table', sprite: 'candle_side_table', height: 158 },
+      { id: 'gramophone', label: 'Gramophone', sprite: 'gramophone_side_table', height: 188 },
     ],
   },
   {
@@ -281,6 +293,13 @@ export const FURNITURE_SLOTS: readonly SlotDef[] = [
         height: 175,
         glow: { x: 50, y: 58 },
       },
+      {
+        id: 'pleated',
+        label: 'Pleated lamp',
+        sprite: 'pleated_floor_lamp',
+        height: 272,
+        glow: { x: 50, y: 17 },
+      },
     ],
   },
   {
@@ -299,6 +318,7 @@ export const FURNITURE_SLOTS: readonly SlotDef[] = [
       { id: 'tea-trolley', label: 'Tea trolley', sprite: 'tea_trolley', height: 210 },
       { id: 'blanket-basket', label: 'Blanket basket', sprite: 'fireplace_basket_set', height: 192 },
       { id: 'herb-cart', label: 'Herb cart', sprite: 'two_wheeled_herb_cart', height: 215 },
+      { id: 'guitar-stand', label: 'Guitar stand', sprite: 'acoustic_guitar_nook', height: 210 },
     ],
   },
   {
@@ -318,6 +338,8 @@ export const FURNITURE_SLOTS: readonly SlotDef[] = [
       { id: 'calamondin', label: 'Citrus tree', sprite: 'potted_calamondin_tree', height: 240 },
       { id: 'monstera', label: 'Monstera pot', sprite: 'monstera_ceramic_pot', height: 225 },
       { id: 'herb-bed', label: 'Herb planter', sprite: 'raised_herb_bed', height: 180 },
+      { id: 'plant-stand', label: 'Plant stand', sprite: 'tiered_plant_stand', height: 230 },
+      { id: 'fiddle-leaf', label: 'Fiddle-leaf fig', sprite: 'fiddle_leaf_basket', height: 245 },
     ],
   },
   {
@@ -334,6 +356,7 @@ export const FURNITURE_SLOTS: readonly SlotDef[] = [
       { id: 'pet-basket', label: 'Woven pet bed', sprite: 'woven_pet_basket', height: 118 },
       { id: 'stool', label: 'Orchard stool', sprite: 'curved_orchard_stool', height: 128 },
       { id: 'ottoman', label: 'Knit ottoman', sprite: 'knit_ottoman', height: 112 },
+      { id: 'floor-nest', label: 'Quilt cushions', sprite: 'quilted_floor_nest', height: 118 },
     ],
   },
   {
@@ -353,6 +376,7 @@ export const FURNITURE_SLOTS: readonly SlotDef[] = [
       { id: 'hearth-mat', label: 'Hearth mat', sprite: 'hearth_braided_mat', height: 136 },
       { id: 'fleece', label: 'Cloud fleece', sprite: 'oat_fleece_rug', height: 140 },
       { id: 'botanical', label: 'Leaf runner', sprite: 'botanical_runner_rug', height: 145 },
+      { id: 'sunburst', label: 'Sunburst mat', sprite: 'sunburst_hearth_mat', height: 140 },
     ],
   },
   {
@@ -373,6 +397,7 @@ export const FURNITURE_SLOTS: readonly SlotDef[] = [
       { id: 'ivy-basket', label: 'Ivy basket', sprite: 'hanging_ivy_basket', height: 190 },
       { id: 'lantern', label: 'Hanging lantern', sprite: 'hanging_cottage_lantern', height: 185 },
       { id: 'dried-herbs', label: 'Dried herbs', sprite: 'hanging_dried_herbs', height: 185 },
+      { id: 'suncatcher', label: 'Sun mobile', sprite: 'hanging_suncatcher_mobile', height: 190 },
     ],
   },
   {
@@ -393,6 +418,7 @@ export const FURNITURE_SLOTS: readonly SlotDef[] = [
       { id: 'lights', label: 'Fairy lights', sprite: 'ceiling_fairy_lights', height: 118 },
       { id: 'bunting', label: 'Fabric bunting', sprite: 'ceiling_fabric_bunting', height: 115 },
       { id: 'flowers', label: 'Flower swag', sprite: 'ceiling_flower_swag', height: 118 },
+      { id: 'stars', label: 'Star garland', sprite: 'ceiling_star_garland', height: 118 },
     ],
   },
   {
@@ -409,6 +435,7 @@ export const FURNITURE_SLOTS: readonly SlotDef[] = [
       { id: 'painting', label: 'Hillside art', sprite: 'botanical_framed_art', height: 165 },
       { id: 'shelf', label: 'Wall shelf', sprite: 'wall_floating_shelf', height: 170 },
       { id: 'tapestry', label: 'Sun tapestry', sprite: 'botanical_wall_tapestry', height: 175 },
+      { id: 'wreath', label: 'Herb wreath', sprite: 'botanical_herb_wreath', height: 168 },
     ],
   },
   {
@@ -425,6 +452,7 @@ export const FURNITURE_SLOTS: readonly SlotDef[] = [
       { id: 'mirror', label: 'Wreath mirror', sprite: 'cottage_oval_mirror', height: 165 },
       { id: 'macrame', label: 'Macramé', sprite: 'macrame_wall_hanging', height: 175 },
       { id: 'gallery', label: 'Gallery frames', sprite: 'cottage_gallery_frames', height: 165 },
+      { id: 'cuckoo', label: 'Cuckoo clock', sprite: 'cottage_cuckoo_clock', height: 160 },
     ],
   },
 ];

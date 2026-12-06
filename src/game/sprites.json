@@ -27,6 +27,10 @@
     "w": 213,
     "h": 160
   },
+  "rattan_coffee_table": {
+    "w": 213,
+    "h": 160
+  },
   "braided_oval_rug": {
     "w": 515,
     "h": 250
@@ -52,6 +56,10 @@
     "h": 340
   },
   "walnut_display_bookshelf": {
+    "w": 258,
+    "h": 340
+  },
+  "cottage_curio_cabinet": {
     "w": 258,
     "h": 340
   },
@@ -87,6 +95,10 @@
     "w": 282,
     "h": 220
   },
+  "sage_hutch_tv": {
+    "w": 267,
+    "h": 220
+  },
   "sage_wingback_chair": {
     "w": 184,
     "h": 205
@@ -98,6 +110,10 @@
   "plum_tub_armchair": {
     "w": 195,
     "h": 195
+  },
+  "terracotta_quilt_chair": {
+    "w": 211,
+    "h": 205
   },
   "oak_end_table": {
     "w": 114,
@@ -111,6 +127,10 @@
     "w": 126,
     "h": 158
   },
+  "gramophone_side_table": {
+    "w": 105,
+    "h": 188
+  },
   "standing_globe_floor_lamp": {
     "w": 154,
     "h": 280
@@ -123,6 +143,10 @@
     "w": 121,
     "h": 175
   },
+  "pleated_floor_lamp": {
+    "w": 110,
+    "h": 272
+  },
   "hearth_braided_mat": {
     "w": 249,
     "h": 136
@@ -134,6 +158,10 @@
   "botanical_runner_rug": {
     "w": 236,
     "h": 145
+  },
+  "sunburst_hearth_mat": {
+    "w": 289,
+    "h": 140
   },
   "hanging_terracotta_plant": {
     "w": 112,
@@ -151,6 +179,10 @@
     "w": 120,
     "h": 185
   },
+  "hanging_suncatcher_mobile": {
+    "w": 102,
+    "h": 190
+  },
   "ceiling_vine_garland": {
     "w": 264,
     "h": 115
@@ -165,6 +197,10 @@
   },
   "ceiling_flower_swag": {
     "w": 284,
+    "h": 118
+  },
+  "ceiling_star_garland": {
+    "w": 212,
     "h": 118
   },
   "wall_pinboard_trio": {
@@ -183,6 +219,10 @@
     "w": 121,
     "h": 175
   },
+  "botanical_herb_wreath": {
+    "w": 166,
+    "h": 168
+  },
   "wall_clock": {
     "w": 117,
     "h": 145
@@ -199,6 +239,10 @@
     "w": 146,
     "h": 165
   },
+  "cottage_cuckoo_clock": {
+    "w": 113,
+    "h": 160
+  },
   "seed_drawer_cabinet": {
     "w": 210,
     "h": 210
@@ -211,6 +255,10 @@
     "w": 195,
     "h": 255
   },
+  "cottage_tea_bar": {
+    "w": 230,
+    "h": 215
+  },
   "tea_trolley": {
     "w": 264,
     "h": 210
@@ -222,6 +270,10 @@
   "fireplace_basket_set": {
     "w": 224,
     "h": 192
+  },
+  "acoustic_guitar_nook": {
+    "w": 200,
+    "h": 210
   },
   "patchwork_floor_cushion": {
     "w": 148,
@@ -239,6 +291,10 @@
     "w": 136,
     "h": 112
   },
+  "quilted_floor_nest": {
+    "w": 187,
+    "h": 118
+  },
   "potted_calamondin_tree": {
     "w": 157,
     "h": 240
@@ -250,6 +306,14 @@
   "raised_herb_bed": {
     "w": 200,
     "h": 180
+  },
+  "tiered_plant_stand": {
+    "w": 188,
+    "h": 230
+  },
+  "fiddle_leaf_basket": {
+    "w": 124,
+    "h": 245
   },
   "mossback_hedgehog": {
     "w": 117,

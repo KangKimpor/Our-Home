@@ -52,6 +52,7 @@ const EXPECTED = {
       ['oak', 'Honey oak', 'low_oak_coffee_table', 160],
       ['teal', 'Painted teal', 'teal_coffee_table', 160],
       ['walnut', 'Warm walnut', 'walnut_coffee_table', 160],
+      ['rattan', 'Woven table', 'rattan_coffee_table', 160],
     ],
   },
   'reading-nook': {
@@ -77,6 +78,7 @@ const EXPECTED = {
       ['wood-console', 'Oak console TV', 'cottage_tv_console', 220],
       ['retro-tv', 'Retro wood TV', 'retro_wood_tv', 215],
       ['teal-media', 'Teal media TV', 'teal_media_tv', 220],
+      ['sage-hutch', 'Sage hutch TV', 'sage_hutch_tv', 220],
     ],
   },
   bookshelf: {
@@ -89,6 +91,7 @@ const EXPECTED = {
       ['oak', 'Oak bookshelf', 'arched_display_bookshelf', 340],
       ['sage', 'Sage bookshelf', 'sage_display_bookshelf', 340],
       ['walnut', 'Walnut shelf', 'walnut_display_bookshelf', 340],
+      ['curio', 'Curio cabinet', 'cottage_curio_cabinet', 340],
     ],
   },
   cabinet: {
@@ -101,6 +104,7 @@ const EXPECTED = {
       ['apothecary', 'Seed cabinet', 'seed_drawer_cabinet', 210],
       ['sideboard', 'Teal sideboard', 'cottage_sideboard', 215],
       ['trellis', 'Flower trellis', 'flowering_trellis', 255],
+      ['tea-bar', 'Tea bar', 'cottage_tea_bar', 215],
     ],
   },
   armchair: {
@@ -113,6 +117,7 @@ const EXPECTED = {
       ['wingback', 'Sage wingback', 'sage_wingback_chair', 205],
       ['rocking', 'Oak rocker', 'cottage_rocking_chair', 208],
       ['tub', 'Plum armchair', 'plum_tub_armchair', 195],
+      ['quilted', 'Terracotta chair', 'terracotta_quilt_chair', 205],
     ],
   },
   'side-table': {
@@ -125,6 +130,7 @@ const EXPECTED = {
       ['oak-end', 'Tea end table', 'oak_end_table', 155],
       ['record-stand', 'Record stand', 'vinyl_record_stand', 162],
       ['candle-table', 'Candle table', 'candle_side_table', 158],
+      ['gramophone', 'Gramophone', 'gramophone_side_table', 188],
     ],
   },
   lamp: {
@@ -137,6 +143,7 @@ const EXPECTED = {
       ['globe', 'Globe lamp', 'standing_globe_floor_lamp', 280],
       ['reading', 'Table lamp', 'pedestal_reading_lamp', 248],
       ['lantern', 'Candle lantern', 'greenhouse_lantern', 175],
+      ['pleated', 'Pleated lamp', 'pleated_floor_lamp', 272],
     ],
   },
   trolley: {
@@ -149,6 +156,7 @@ const EXPECTED = {
       ['tea-trolley', 'Tea trolley', 'tea_trolley', 210],
       ['blanket-basket', 'Blanket basket', 'fireplace_basket_set', 192],
       ['herb-cart', 'Herb cart', 'two_wheeled_herb_cart', 215],
+      ['guitar-stand', 'Guitar stand', 'acoustic_guitar_nook', 210],
     ],
   },
   tree: {
@@ -161,6 +169,8 @@ const EXPECTED = {
       ['calamondin', 'Citrus tree', 'potted_calamondin_tree', 240],
       ['monstera', 'Monstera pot', 'monstera_ceramic_pot', 225],
       ['herb-bed', 'Herb planter', 'raised_herb_bed', 180],
+      ['plant-stand', 'Plant stand', 'tiered_plant_stand', 230],
+      ['fiddle-leaf', 'Fiddle-leaf fig', 'fiddle_leaf_basket', 245],
     ],
   },
   cushion: {
@@ -174,6 +184,7 @@ const EXPECTED = {
       ['pet-basket', 'Woven pet bed', 'woven_pet_basket', 118],
       ['stool', 'Orchard stool', 'curved_orchard_stool', 128],
       ['ottoman', 'Knit ottoman', 'knit_ottoman', 112],
+      ['floor-nest', 'Quilt cushions', 'quilted_floor_nest', 118],
     ],
   },
   'accent-rug': {
@@ -186,6 +197,7 @@ const EXPECTED = {
       ['hearth-mat', 'Hearth mat', 'hearth_braided_mat', 136],
       ['fleece', 'Cloud fleece', 'oat_fleece_rug', 140],
       ['botanical', 'Leaf runner', 'botanical_runner_rug', 145],
+      ['sunburst', 'Sunburst mat', 'sunburst_hearth_mat', 140],
     ],
   },
   'hanging-decor': {
@@ -199,6 +211,7 @@ const EXPECTED = {
       ['ivy-basket', 'Ivy basket', 'hanging_ivy_basket', 190],
       ['lantern', 'Hanging lantern', 'hanging_cottage_lantern', 185],
       ['dried-herbs', 'Dried herbs', 'hanging_dried_herbs', 185],
+      ['suncatcher', 'Sun mobile', 'hanging_suncatcher_mobile', 190],
     ],
   },
   garland: {
@@ -212,6 +225,7 @@ const EXPECTED = {
       ['lights', 'Fairy lights', 'ceiling_fairy_lights', 118],
       ['bunting', 'Fabric bunting', 'ceiling_fabric_bunting', 115],
       ['flowers', 'Flower swag', 'ceiling_flower_swag', 118],
+      ['stars', 'Star garland', 'ceiling_star_garland', 118],
     ],
   },
   pinboard: {
@@ -225,6 +239,7 @@ const EXPECTED = {
       ['painting', 'Hillside art', 'botanical_framed_art', 165],
       ['shelf', 'Wall shelf', 'wall_floating_shelf', 170],
       ['tapestry', 'Sun tapestry', 'botanical_wall_tapestry', 175],
+      ['wreath', 'Herb wreath', 'botanical_herb_wreath', 168],
     ],
   },
   clock: {
@@ -238,6 +253,7 @@ const EXPECTED = {
       ['mirror', 'Wreath mirror', 'cottage_oval_mirror', 165],
       ['macrame', 'Macramé', 'macrame_wall_hanging', 175],
       ['gallery', 'Gallery frames', 'cottage_gallery_frames', 165],
+      ['cuckoo', 'Cuckoo clock', 'cottage_cuckoo_clock', 160],
     ],
   },
 } as const;
@@ -274,6 +290,7 @@ describe('living room furniture and decor catalog', () => {
       { x: 20, y: 33 },
       { x: 50, y: 24 },
       { x: 50, y: 58 },
+      { x: 50, y: 17 },
     ]);
     for (const option of SLOT_BY_ID.tv.options) {
       expect(option.screenGlow).toBeDefined();

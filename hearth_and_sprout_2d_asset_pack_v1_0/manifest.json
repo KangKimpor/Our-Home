@@ -4,7 +4,7 @@
   "style_pass": "hand_drawn_sofa_benchmark_unified_v6_0",
   "creation_date": "2026-11-25",
   "clean_room_status": "original_from_scratch_no_third_party_reference_assets_included",
-  "total_sprites": 88,
+  "total_sprites": 104,
   "total_backgrounds": 1,
   "total_previews": 1,
   "category_counts": {
@@ -12,7 +12,7 @@
     "garden": 7,
     "characters": 18,
     "small_props": 5,
-    "living_room": 52
+    "living_room": 68
   },
   "style_guide": "STYLE_GUIDE.md",
   "qa_report": "QA_REPORT.md",
@@ -3026,6 +3026,550 @@
       "usage_terms_notes": "Hearth & Sprout living room asset harmonized to #312210 ink and matte botanical gouache palette.",
       "file_size_bytes": 360220,
       "sha256": "8ecaafdf5ca38ceed933a1fe891e9e55bcab876144489c0238bcdb9f54506a6e"
+    },
+    {
+      "id": "cottage_curio_cabinet",
+      "filename": "sprites/living_room/cottage_curio_cabinet.png",
+      "category": "living_room",
+      "description": "Hearth & Sprout cottage curio cabinet living room asset.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.4801,
+        "padding_px": {
+          "top": 32,
+          "right": 86,
+          "bottom": 32,
+          "left": 86
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity living room expansion)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.mjs + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-06",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout living room asset harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 369442,
+      "sha256": "eae83f50e2d234841870779d3e4f8530aee9eeeaa4eada5d24780df2a478a06c"
+    },
+    {
+      "id": "cottage_tea_bar",
+      "filename": "sprites/living_room/cottage_tea_bar.png",
+      "category": "living_room",
+      "description": "Hearth & Sprout cottage tea bar living room asset.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.4707,
+        "padding_px": {
+          "top": 47,
+          "right": 32,
+          "bottom": 48,
+          "left": 32
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity living room expansion)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.mjs + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-06",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout living room asset harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 344899,
+      "sha256": "0ec7c493e965b268dfc740c04fa09bd9a89f0a3fc928a4a94f873a237de125c5"
+    },
+    {
+      "id": "sage_hutch_tv",
+      "filename": "sprites/living_room/sage_hutch_tv.png",
+      "category": "living_room",
+      "description": "Hearth & Sprout sage hutch tv living room asset.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.5306,
+        "padding_px": {
+          "top": 72,
+          "right": 32,
+          "bottom": 72,
+          "left": 32
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity living room expansion)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.mjs + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-06",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout living room asset harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 299559,
+      "sha256": "915ddd4a3707934d046dc10a0b804d6328bac0cf754e8e346291e21998c0c155"
+    },
+    {
+      "id": "rattan_coffee_table",
+      "filename": "sprites/living_room/rattan_coffee_table.png",
+      "category": "living_room",
+      "description": "Hearth & Sprout rattan coffee table living room asset.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.7388,
+        "padding_px": {
+          "top": 89,
+          "right": 32,
+          "bottom": 89,
+          "left": 32
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity living room expansion)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.mjs + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-06",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout living room asset harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 199100,
+      "sha256": "c9cd669cd9448d07d1f2bbc49a9ec2d6d142eb4f08e7805e98b9dbbededb10bb"
+    },
+    {
+      "id": "terracotta_quilt_chair",
+      "filename": "sprites/living_room/terracotta_quilt_chair.png",
+      "category": "living_room",
+      "description": "Hearth & Sprout terracotta quilt chair living room asset.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.485,
+        "padding_px": {
+          "top": 38,
+          "right": 32,
+          "bottom": 39,
+          "left": 32
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity living room expansion)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.mjs + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-06",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout living room asset harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 324585,
+      "sha256": "09e0782b90a2cf2c7372d8626ddb6f8643ac2707224667551bb10ba664b2c1f6"
+    },
+    {
+      "id": "gramophone_side_table",
+      "filename": "sprites/living_room/gramophone_side_table.png",
+      "category": "living_room",
+      "description": "Hearth & Sprout gramophone side table living room asset.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.7453,
+        "padding_px": {
+          "top": 32,
+          "right": 131,
+          "bottom": 32,
+          "left": 131
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity living room expansion)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.mjs + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-06",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout living room asset harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 205708,
+      "sha256": "00ddec80a58f8b927d0efd680a116b17fcb8465b390b583ac758fa5e2a038e37"
+    },
+    {
+      "id": "pleated_floor_lamp",
+      "filename": "sprites/living_room/pleated_floor_lamp.png",
+      "category": "living_room",
+      "description": "Hearth & Sprout pleated floor lamp living room asset.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.8793,
+        "padding_px": {
+          "top": 32,
+          "right": 165,
+          "bottom": 32,
+          "left": 164
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity living room expansion)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.mjs + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-06",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout living room asset harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 96074,
+      "sha256": "b072ae308e9eae06212d9fcb5aa364bdd7d8c8e17381407bc5d3cff859a41ce2"
+    },
+    {
+      "id": "acoustic_guitar_nook",
+      "filename": "sprites/living_room/acoustic_guitar_nook.png",
+      "category": "living_room",
+      "description": "Hearth & Sprout acoustic guitar nook living room asset.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.706,
+        "padding_px": {
+          "top": 32,
+          "right": 43,
+          "bottom": 32,
+          "left": 43
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity living room expansion)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.mjs + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-06",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout living room asset harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 233063,
+      "sha256": "66c8ba335bf01a32a8cac51421764a2cb7ebff6fe5255bcfe0f0719ec3b28c4a"
+    },
+    {
+      "id": "botanical_herb_wreath",
+      "filename": "sprites/living_room/botanical_herb_wreath.png",
+      "category": "living_room",
+      "description": "Hearth & Sprout botanical herb wreath living room asset.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.631,
+        "padding_px": {
+          "top": 32,
+          "right": 36,
+          "bottom": 32,
+          "left": 36
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity living room expansion)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.mjs + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-06",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout living room asset harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 311616,
+      "sha256": "b5a5a6bca1cd73337834070cb3ba7c8148b71cdafefb78b8fb043a7605456dc3"
+    },
+    {
+      "id": "cottage_cuckoo_clock",
+      "filename": "sprites/living_room/cottage_cuckoo_clock.png",
+      "category": "living_room",
+      "description": "Hearth & Sprout cottage cuckoo clock living room asset.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.7192,
+        "padding_px": {
+          "top": 32,
+          "right": 99,
+          "bottom": 32,
+          "left": 99
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity living room expansion)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.mjs + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-06",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout living room asset harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 211684,
+      "sha256": "3cffe8e4f09346f5020a6516bc704a52c58c1a46ae1da0c90295775b6ea9bcda"
+    },
+    {
+      "id": "hanging_suncatcher_mobile",
+      "filename": "sprites/living_room/hanging_suncatcher_mobile.png",
+      "category": "living_room",
+      "description": "Hearth & Sprout hanging suncatcher mobile living room asset.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.8687,
+        "padding_px": {
+          "top": 32,
+          "right": 137,
+          "bottom": 32,
+          "left": 136
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity living room expansion)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.mjs + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-06",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout living room asset harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 117650,
+      "sha256": "f440a8e8f11683271cd03468dfa5f8c725cadc8dfabd727a81df541b4a723e77"
+    },
+    {
+      "id": "ceiling_star_garland",
+      "filename": "sprites/living_room/ceiling_star_garland.png",
+      "category": "living_room",
+      "description": "Hearth & Sprout ceiling star garland living room asset.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.9081,
+        "padding_px": {
+          "top": 132,
+          "right": 32,
+          "bottom": 132,
+          "left": 32
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity living room expansion)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.mjs + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-06",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout living room asset harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 86684,
+      "sha256": "124b3cfe9274b013b52f075be000a9b35e89618f7e72a9a29dd00da474a234be"
+    },
+    {
+      "id": "tiered_plant_stand",
+      "filename": "sprites/living_room/tiered_plant_stand.png",
+      "category": "living_room",
+      "description": "Hearth & Sprout tiered plant stand living room asset.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.6103,
+        "padding_px": {
+          "top": 32,
+          "right": 73,
+          "bottom": 32,
+          "left": 73
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity living room expansion)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.mjs + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-06",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout living room asset harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 321622,
+      "sha256": "f0620fd8cc2a4f8678696ed125d7965ffe402494f50b30d6041ce2bc4a344428"
+    },
+    {
+      "id": "fiddle_leaf_basket",
+      "filename": "sprites/living_room/fiddle_leaf_basket.png",
+      "category": "living_room",
+      "description": "Hearth & Sprout fiddle leaf basket living room asset.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.764,
+        "padding_px": {
+          "top": 32,
+          "right": 142,
+          "bottom": 32,
+          "left": 141
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity living room expansion)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.mjs + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-06",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout living room asset harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 189992,
+      "sha256": "646b2ab58f439b75465b7fff57d250029e7c04ce28e55ce57369d941cc66f7a8"
+    },
+    {
+      "id": "sunburst_hearth_mat",
+      "filename": "sprites/living_room/sunburst_hearth_mat.png",
+      "category": "living_room",
+      "description": "Hearth & Sprout sunburst hearth mat living room asset.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.716,
+        "padding_px": {
+          "top": 148,
+          "right": 32,
+          "bottom": 149,
+          "left": 32
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity living room expansion)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.mjs + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-06",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout living room asset harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 202578,
+      "sha256": "f1e8936aca002afb82c58c4303b4da344780435f5043123eb4d275ae9452405f"
+    },
+    {
+      "id": "quilted_floor_nest",
+      "filename": "sprites/living_room/quilted_floor_nest.png",
+      "category": "living_room",
+      "description": "Hearth & Sprout quilted floor nest living room asset.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.7075,
+        "padding_px": {
+          "top": 115,
+          "right": 32,
+          "bottom": 115,
+          "left": 32
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity living room expansion)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.mjs + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-06",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout living room asset harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 207999,
+      "sha256": "c14672f8df15aa59828d56d5611bacac622af402a311d5d04ccb847bed5c208d"
     }
   ],
   "backgrounds": [
