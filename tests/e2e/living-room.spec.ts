@@ -846,7 +846,15 @@ test('Outfits popover uses hand-drawn cards, check badge, and a working close bu
   expect(badge.size).toBeGreaterThan(16);
   expect(badge.fits).toBe(true);
   // No extra <img> tags for the badge: only the outfit thumbnails.
-  await expect(picker.locator('img')).toHaveCount(2);
+  await expect(picker.locator('img')).toHaveCount(3);
+
+  // Switch to Him's wardrobe tab and verify his outfits are selectable too.
+  await page.getByTestId('outfit-tab-him').click();
+  await expect(picker.locator('img')).toHaveCount(4);
+  await page.getByTestId('outfit-option-sweater').click();
+  await expect(page.getByTestId('character-him')).toHaveAttribute('data-outfit', 'sweater');
+  await page.getByTestId('outfit-option-casual').click();
+  await expect(page.getByTestId('character-him')).toHaveAttribute('data-outfit', 'casual');
 
   const close = page.getByTestId('outfit-close');
   await expect(close).toHaveAttribute('aria-label', 'Close outfits');

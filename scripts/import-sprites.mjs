@@ -149,7 +149,11 @@ const SPRITE_SPECS = {
   // Residents
   resident_her: { height: 275, inkBlend: 0.45, wobble: 2.35, uneven: 1.0 },
   resident_her_badminton: { height: 275, inkBlend: 0.45, wobble: 2.35, uneven: 1.0 },
+  resident_her_capri: { height: 275, inkBlend: 0.45, wobble: 2.35, uneven: 1.0 },
   resident_him: { height: 295, inkBlend: 0.45, wobble: 2.35, uneven: 1.0 },
+  resident_him_sweater: { height: 295, inkBlend: 0.45, wobble: 2.35, uneven: 1.0 },
+  resident_him_badminton: { height: 295, inkBlend: 0.45, wobble: 2.35, uneven: 1.0 },
+  resident_him_hoodie: { height: 295, inkBlend: 0.45, wobble: 2.35, uneven: 1.0 },
 };
 
 // Multi-frame horizontal animation strips built from aligned 512x512 pack frames.
@@ -175,8 +179,56 @@ const SPRITE_STRIPS = {
     wobble: 2.35,
     uneven: 1.0,
   },
+  resident_her_capri_walk: {
+    frames: [
+      'resident_her_capri_walk_1',
+      'resident_her_capri_walk_2',
+      'resident_her_capri_walk_3',
+      'resident_her_capri_walk_4',
+    ],
+    height: 275,
+    inkBlend: 0.45,
+    wobble: 2.35,
+    uneven: 1.0,
+  },
   resident_him_walk: {
     frames: ['resident_him_walk_1', 'resident_him_walk_2', 'resident_him_walk_3', 'resident_him_walk_4'],
+    height: 295,
+    inkBlend: 0.45,
+    wobble: 2.35,
+    uneven: 1.0,
+  },
+  resident_him_sweater_walk: {
+    frames: [
+      'resident_him_sweater_walk_1',
+      'resident_him_sweater_walk_2',
+      'resident_him_sweater_walk_3',
+      'resident_him_sweater_walk_4',
+    ],
+    height: 295,
+    inkBlend: 0.45,
+    wobble: 2.35,
+    uneven: 1.0,
+  },
+  resident_him_badminton_walk: {
+    frames: [
+      'resident_him_badminton_walk_1',
+      'resident_him_badminton_walk_2',
+      'resident_him_badminton_walk_3',
+      'resident_him_badminton_walk_4',
+    ],
+    height: 295,
+    inkBlend: 0.45,
+    wobble: 2.35,
+    uneven: 1.0,
+  },
+  resident_him_hoodie_walk: {
+    frames: [
+      'resident_him_hoodie_walk_1',
+      'resident_him_hoodie_walk_2',
+      'resident_him_hoodie_walk_3',
+      'resident_him_hoodie_walk_4',
+    ],
     height: 295,
     inkBlend: 0.45,
     wobble: 2.35,

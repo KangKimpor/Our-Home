@@ -335,8 +335,24 @@
     "w": 147,
     "h": 275
   },
+  "resident_her_capri": {
+    "w": 125,
+    "h": 275
+  },
   "resident_him": {
     "w": 128,
+    "h": 295
+  },
+  "resident_him_sweater": {
+    "w": 129,
+    "h": 295
+  },
+  "resident_him_badminton": {
+    "w": 197,
+    "h": 295
+  },
+  "resident_him_hoodie": {
+    "w": 129,
     "h": 295
   },
   "resident_her_walk": {
@@ -349,8 +365,28 @@
     "h": 275,
     "frames": 4
   },
+  "resident_her_capri_walk": {
+    "w": 146,
+    "h": 275,
+    "frames": 4
+  },
   "resident_him_walk": {
     "w": 150,
+    "h": 295,
+    "frames": 4
+  },
+  "resident_him_sweater_walk": {
+    "w": 149,
+    "h": 295,
+    "frames": 4
+  },
+  "resident_him_badminton_walk": {
+    "w": 315,
+    "h": 295,
+    "frames": 4
+  },
+  "resident_him_hoodie_walk": {
+    "w": 155,
     "h": 295,
     "frames": 4
   }

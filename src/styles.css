@@ -628,12 +628,21 @@ body,
   border-image-repeat: stretch;
   pointer-events: none;
 }
+.outfit-tabs {
+  padding: 2px 2px 4px;
+}
 .outfit-grid {
   display: flex;
   align-items: stretch;
   gap: 10px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
   /* Headroom so the check badge on a selected card is never clipped. */
   padding: 8px 8px 4px 4px;
+}
+.outfit-grid::-webkit-scrollbar {
+  display: none;
 }
 
 /* Option cards (outfits + decorate): hand-inked linen card, honey-oak frame when picked. */

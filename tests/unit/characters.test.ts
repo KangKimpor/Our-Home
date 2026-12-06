@@ -97,18 +97,27 @@ describe('characters', () => {
     expect(placed.walkPhase).toBe(0);
   });
 
-  it('resolves and persists selectable outfits for her character', () => {
+  it('resolves and persists selectable outfits for both resident characters', () => {
     const her = CHARACTERS.find((c) => c.id === 'her')!;
-    expect(her.outfits.map((o) => o.id)).toEqual(['dress', 'badminton']);
-    for (const outfit of her.outfits) {
-      expect(sprites[outfit.sprite].h).toBe(her.height);
-      const walkMeta = sprites[outfit.walkSprite] as { w: number; h: number; frames?: number };
-      expect(walkMeta.frames).toBe(outfit.walkFrames);
-      expect(walkMeta.h).toBe(her.height);
+    const him = CHARACTERS.find((c) => c.id === 'him')!;
+    expect(her.outfits.map((o) => o.id)).toEqual(['dress', 'badminton', 'capri']);
+    expect(him.outfits.map((o) => o.id)).toEqual(['casual', 'sweater', 'badminton', 'hoodie']);
+    for (const def of [her, him]) {
+      for (const outfit of def.outfits) {
+        expect(sprites[outfit.sprite].h, `${def.id}/${outfit.id}`).toBe(def.height);
+        const walkMeta = sprites[outfit.walkSprite] as { w: number; h: number; frames?: number };
+        expect(walkMeta.frames, `${def.id}/${outfit.id}`).toBe(outfit.walkFrames);
+        expect(walkMeta.h, `${def.id}/${outfit.id}`).toBe(def.height);
+      }
     }
 
     expect(resolveCharacterOutfit(her, 'badminton').sprite).toBe('resident_her_badminton');
+    expect(resolveCharacterOutfit(her, 'capri').sprite).toBe('resident_her_capri');
     expect(resolveCharacterOutfit(her, 'unknown').id).toBe('dress');
+    expect(resolveCharacterOutfit(him, 'sweater').sprite).toBe('resident_him_sweater');
+    expect(resolveCharacterOutfit(him, 'badminton').sprite).toBe('resident_him_badminton');
+    expect(resolveCharacterOutfit(him, 'hoodie').sprite).toBe('resident_him_hoodie');
+    expect(resolveCharacterOutfit(him, 'unknown').id).toBe('casual');
 
     const store: Record<string, string> = {};
     const storage = {
@@ -117,10 +126,10 @@ describe('characters', () => {
         store[k] = v;
       },
     };
-    saveOutfits(storage, { ...DEFAULT_OUTFITS, her: 'badminton' });
-    expect(loadOutfits(storage)).toEqual({ her: 'badminton', him: 'casual' });
+    saveOutfits(storage, { her: 'capri', him: 'sweater' });
+    expect(loadOutfits(storage)).toEqual({ her: 'capri', him: 'sweater' });
 
-    store['our-home:outfits:v1'] = JSON.stringify({ her: 'invalid-id' });
+    store['our-home:outfits:v1'] = JSON.stringify({ her: 'invalid-id', him: 'nope' });
     expect(loadOutfits(storage)).toEqual(DEFAULT_OUTFITS);
   });
 });

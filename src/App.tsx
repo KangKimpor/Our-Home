@@ -11,7 +11,7 @@ import {
   type SlotDef,
 } from './game/layout';
 import { characterControl, roleLabel, type EmoteId, type PlayerRole } from './game/multiplayer';
-import type { SlotId } from './game/sharedHomeCore';
+import type { ResidentId, SlotId } from './game/sharedHomeCore';
 import { versionedAssetUrl } from './game/version';
 import { Character, type CharacterController } from './ui/Character';
 import { DecoratePanel, type DecorateTarget } from './ui/DecoratePanel';
@@ -25,7 +25,6 @@ import { useMultiplayer } from './ui/useMultiplayer';
 import { useSharedHome } from './ui/useSharedHome';
 
 const storage = typeof window !== 'undefined' ? window.localStorage : undefined;
-const HER_DEF = CHARACTERS.find((c) => c.id === 'her')!;
 
 /** Taps above this line hit the back wall, not the floor (room px). */
 const FLOOR_TAP_MIN_Y = ROOM.wallBottom + 20;
@@ -163,6 +162,7 @@ export function App() {
     onLocalChange: (state) => send({ type: 'home_state', state }),
   });
   const [panel, setPanel] = useState<HudPanel>(null);
+  const [outfitResident, setOutfitResident] = useState<ResidentId>('her');
   const [decorateTarget, setDecorateTarget] = useState<DecorateTarget>('sofa');
   const [showHint, setShowHint] = useState(true);
   const [itemPulses, setItemPulses] = useState<Partial<Record<SlotId, number>>>({});
@@ -216,10 +216,10 @@ export function App() {
     setPanel((open) => (open === 'outfit' ? null : open));
   }, []);
 
-  const selectHerOutfit = useCallback(
-    (outfitId: string) => {
+  const selectOutfit = useCallback(
+    (residentId: ResidentId, outfitId: string) => {
       setShowHint(false);
-      update({ outfits: { her: outfitId } });
+      update({ outfits: { [residentId]: outfitId } });
     },
     [update],
   );
@@ -392,9 +392,11 @@ export function App() {
           {panel === 'emote' && <EmotePanel onPick={sendEmote} onClose={() => setPanel(null)} />}
           {outfitMenuOpen && (
             <OutfitPanel
-              character={HER_DEF}
-              selectedId={home.outfits.her}
-              onPick={selectHerOutfit}
+              characters={CHARACTERS}
+              active={outfitResident}
+              outfits={home.outfits}
+              onSelectResident={setOutfitResident}
+              onPick={selectOutfit}
               onClose={() => setPanel(null)}
             />
           )}
