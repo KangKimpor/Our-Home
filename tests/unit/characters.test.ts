@@ -100,7 +100,7 @@ describe('characters', () => {
   it('resolves and persists selectable outfits for both resident characters', () => {
     const her = CHARACTERS.find((c) => c.id === 'her')!;
     const him = CHARACTERS.find((c) => c.id === 'him')!;
-    expect(her.outfits.map((o) => o.id)).toEqual(['dress', 'badminton', 'capri']);
+    expect(her.outfits.map((o) => o.id)).toEqual(['dress', 'badminton', 'capri', 'cardigan', 'overalls', 'pajamas']);
     expect(him.outfits.map((o) => o.id)).toEqual(['casual', 'sweater', 'badminton', 'hoodie']);
     for (const def of [her, him]) {
       for (const outfit of def.outfits) {
@@ -113,6 +113,9 @@ describe('characters', () => {
 
     expect(resolveCharacterOutfit(her, 'badminton').sprite).toBe('resident_her_badminton');
     expect(resolveCharacterOutfit(her, 'capri').sprite).toBe('resident_her_capri');
+    expect(resolveCharacterOutfit(her, 'cardigan').sprite).toBe('resident_her_cardigan');
+    expect(resolveCharacterOutfit(her, 'overalls').sprite).toBe('resident_her_overalls');
+    expect(resolveCharacterOutfit(her, 'pajamas').sprite).toBe('resident_her_pajamas');
     expect(resolveCharacterOutfit(her, 'unknown').id).toBe('dress');
     expect(resolveCharacterOutfit(him, 'sweater').sprite).toBe('resident_him_sweater');
     expect(resolveCharacterOutfit(him, 'badminton').sprite).toBe('resident_him_badminton');

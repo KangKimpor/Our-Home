@@ -1,5 +1,5 @@
 {
-  "pack_name": "Hearth & Sprout — Original Home, Living Room & Garden 2D Game Asset Pack",
+  "pack_name": "Hearth & Sprout \u2014 Original Home, Living Room & Garden 2D Game Asset Pack",
   "version": "6.0.0",
   "style_pass": "hand_drawn_sofa_benchmark_unified_v6_0",
   "creation_date": "2026-11-25",
@@ -4250,6 +4250,516 @@
       "usage_terms_notes": "Hearth & Sprout resident outfit sprite harmonized to #312210 ink and matte botanical gouache palette.",
       "file_size_bytes": 122427,
       "sha256": "dcb23881c89ff6ac4d520e9311e9aa642a13b708f016a36ec313992f887169d4"
+    },
+    {
+      "id": "resident_her_cardigan",
+      "filename": "sprites/characters/resident_her_cardigan.png",
+      "category": "characters",
+      "description": "Hearth & Sprout resident her cardigan character sprite.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.7531,
+        "padding_px": {
+          "top": 32,
+          "right": 155,
+          "bottom": 32,
+          "left": 155
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity character outfits)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.py + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-09",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout resident outfit sprite harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 157206,
+      "sha256": "eef535b4bd452714113a58f7dec633a4559f8746283a4c8be40acc6fcba14b5d"
+    },
+    {
+      "id": "resident_her_cardigan_walk_1",
+      "filename": "sprites/characters/resident_her_cardigan_walk_1.png",
+      "category": "characters",
+      "description": "Hearth & Sprout resident her cardigan walk 1 character sprite.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.7625,
+        "padding_px": {
+          "top": 34,
+          "right": 149,
+          "bottom": 32,
+          "left": 158
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity character outfits)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.py + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-09",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout resident outfit sprite harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 154337,
+      "sha256": "98b19ed8f5cb1883187386b7a4c240f90f05527cfd8821ce4bee13d8ad3b8742"
+    },
+    {
+      "id": "resident_her_cardigan_walk_2",
+      "filename": "sprites/characters/resident_her_cardigan_walk_2.png",
+      "category": "characters",
+      "description": "Hearth & Sprout resident her cardigan walk 2 character sprite.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.7688,
+        "padding_px": {
+          "top": 32,
+          "right": 158,
+          "bottom": 32,
+          "left": 162
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity character outfits)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.py + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-09",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout resident outfit sprite harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 148767,
+      "sha256": "49985c7cdd6ff35eeca6c61dc58ac1e94b26cc2de205b0d90274dbd639c82020"
+    },
+    {
+      "id": "resident_her_cardigan_walk_3",
+      "filename": "sprites/characters/resident_her_cardigan_walk_3.png",
+      "category": "characters",
+      "description": "Hearth & Sprout resident her cardigan walk 3 character sprite.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.7679,
+        "padding_px": {
+          "top": 36,
+          "right": 148,
+          "bottom": 32,
+          "left": 147
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity character outfits)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.py + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-09",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout resident outfit sprite harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 151490,
+      "sha256": "1890d4a82890935a13332e65abc2e9e57a6b075152d135880ae08fa0fb919d55"
+    },
+    {
+      "id": "resident_her_cardigan_walk_4",
+      "filename": "sprites/characters/resident_her_cardigan_walk_4.png",
+      "category": "characters",
+      "description": "Hearth & Sprout resident her cardigan walk 4 character sprite.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.7721,
+        "padding_px": {
+          "top": 33,
+          "right": 165,
+          "bottom": 32,
+          "left": 162
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity character outfits)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.py + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-09",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout resident outfit sprite harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 145840,
+      "sha256": "91b418304bd0e7725cef9d25b9d801d588c87764eff92d62cbd7a9d9613ed55a"
+    },
+    {
+      "id": "resident_her_overalls",
+      "filename": "sprites/characters/resident_her_overalls.png",
+      "category": "characters",
+      "description": "Hearth & Sprout resident her overalls character sprite.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.763,
+        "padding_px": {
+          "top": 32,
+          "right": 156,
+          "bottom": 32,
+          "left": 155
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity character outfits)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.py + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-09",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout resident outfit sprite harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 151993,
+      "sha256": "a8f54b6c5e377d78aac18687dfb2c01c55dfc9cf9f1e6cdef1e83b5b903c7439"
+    },
+    {
+      "id": "resident_her_overalls_walk_1",
+      "filename": "sprites/characters/resident_her_overalls_walk_1.png",
+      "category": "characters",
+      "description": "Hearth & Sprout resident her overalls walk 1 character sprite.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.7794,
+        "padding_px": {
+          "top": 36,
+          "right": 146,
+          "bottom": 32,
+          "left": 159
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity character outfits)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.py + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-09",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout resident outfit sprite harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 142239,
+      "sha256": "b9bc5516ec9fb452aacfae96cade3639093e4f19ab2a4e2d66bfed4e1f1c208a"
+    },
+    {
+      "id": "resident_her_overalls_walk_2",
+      "filename": "sprites/characters/resident_her_overalls_walk_2.png",
+      "category": "characters",
+      "description": "Hearth & Sprout resident her overalls walk 2 character sprite.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.7715,
+        "padding_px": {
+          "top": 34,
+          "right": 156,
+          "bottom": 32,
+          "left": 160
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity character outfits)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.py + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-09",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout resident outfit sprite harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 148423,
+      "sha256": "1c3862b899a5710f078496e07b807cb7b831eb23133349a94f733dc567d744ec"
+    },
+    {
+      "id": "resident_her_overalls_walk_3",
+      "filename": "sprites/characters/resident_her_overalls_walk_3.png",
+      "category": "characters",
+      "description": "Hearth & Sprout resident her overalls walk 3 character sprite.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.7851,
+        "padding_px": {
+          "top": 39,
+          "right": 147,
+          "bottom": 32,
+          "left": 146
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity character outfits)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.py + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-09",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout resident outfit sprite harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 145120,
+      "sha256": "92a93f9b04be98419caf9d656840897e59a5a9b964f83015e1d67d8dad2022bc"
+    },
+    {
+      "id": "resident_her_overalls_walk_4",
+      "filename": "sprites/characters/resident_her_overalls_walk_4.png",
+      "category": "characters",
+      "description": "Hearth & Sprout resident her overalls walk 4 character sprite.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.7718,
+        "padding_px": {
+          "top": 32,
+          "right": 164,
+          "bottom": 32,
+          "left": 160
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity character outfits)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.py + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-09",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout resident outfit sprite harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 146971,
+      "sha256": "d44642ce73b9aa8d4f6b512724fa0a4e3a4082cf0aac3cd75043e0b24d755bc8"
+    },
+    {
+      "id": "resident_her_pajamas",
+      "filename": "sprites/characters/resident_her_pajamas.png",
+      "category": "characters",
+      "description": "Hearth & Sprout resident her pajamas character sprite.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.7621,
+        "padding_px": {
+          "top": 32,
+          "right": 156,
+          "bottom": 32,
+          "left": 155
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity character outfits)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.py + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-09",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout resident outfit sprite harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 159261,
+      "sha256": "a8cb8ea62e8b7f8c2e617fdff0a75ebc9b57391d6a5b180a3b9774a570994cc5"
+    },
+    {
+      "id": "resident_her_pajamas_walk_1",
+      "filename": "sprites/characters/resident_her_pajamas_walk_1.png",
+      "category": "characters",
+      "description": "Hearth & Sprout resident her pajamas walk 1 character sprite.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.7677,
+        "padding_px": {
+          "top": 34,
+          "right": 148,
+          "bottom": 32,
+          "left": 154
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity character outfits)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.py + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-09",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout resident outfit sprite harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 155808,
+      "sha256": "9f9fcb5da645aa07cba8296c6cd88b1b0d16dad4c7c5fe0105077946f0ce1e74"
+    },
+    {
+      "id": "resident_her_pajamas_walk_2",
+      "filename": "sprites/characters/resident_her_pajamas_walk_2.png",
+      "category": "characters",
+      "description": "Hearth & Sprout resident her pajamas walk 2 character sprite.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.761,
+        "padding_px": {
+          "top": 32,
+          "right": 155,
+          "bottom": 32,
+          "left": 155
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity character outfits)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.py + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-09",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout resident outfit sprite harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 160268,
+      "sha256": "a5b41032c2e1a3b167c571c38dfb68402aa8dd7ef4c139f59195932389e68742"
+    },
+    {
+      "id": "resident_her_pajamas_walk_3",
+      "filename": "sprites/characters/resident_her_pajamas_walk_3.png",
+      "category": "characters",
+      "description": "Hearth & Sprout resident her pajamas walk 3 character sprite.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.7817,
+        "padding_px": {
+          "top": 42,
+          "right": 141,
+          "bottom": 32,
+          "left": 141
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity character outfits)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.py + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-09",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout resident outfit sprite harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 150624,
+      "sha256": "3d8bc7d86223d99dc79822f1cd2ae4eba4b135522940942fa2850bd1a3f35eb5"
+    },
+    {
+      "id": "resident_her_pajamas_walk_4",
+      "filename": "sprites/characters/resident_her_pajamas_walk_4.png",
+      "category": "characters",
+      "description": "Hearth & Sprout resident her pajamas walk 4 character sprite.",
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "format": "PNG",
+      "color_mode": "RGBA",
+      "transparency": {
+        "has_alpha_channel": true,
+        "transparent_pixel_ratio": 0.7614,
+        "padding_px": {
+          "top": 32,
+          "right": 156,
+          "bottom": 32,
+          "left": 155
+        }
+      },
+      "scale_tier": "medium",
+      "recommended_world_scale": 1,
+      "creator": "AI-assisted creation (Antigravity character outfits)",
+      "tool": "Antigravity image-generator + scripts/slice-sheet.py + scripts/import-sprites.mjs",
+      "source": "our_home_art_style_embedded",
+      "ai_generated": true,
+      "editable_source_file": null,
+      "creation_date": "2026-12-09",
+      "license_status": "unverified",
+      "usage_terms_notes": "Hearth & Sprout resident outfit sprite harmonized to #312210 ink and matte botanical gouache palette.",
+      "file_size_bytes": 159915,
+      "sha256": "1e9903d8bee74576745a28e79f4bc14be946184cd67dba9c9863935e38cb6fdd"
     }
   ],
   "backgrounds": [

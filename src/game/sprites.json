@@ -339,6 +339,18 @@
     "w": 125,
     "h": 275
   },
+  "resident_her_cardigan": {
+    "w": 125,
+    "h": 275
+  },
+  "resident_her_overalls": {
+    "w": 124,
+    "h": 275
+  },
+  "resident_her_pajamas": {
+    "w": 125,
+    "h": 275
+  },
   "resident_him": {
     "w": 128,
     "h": 295
@@ -367,6 +379,21 @@
   },
   "resident_her_capri_walk": {
     "w": 146,
+    "h": 275,
+    "frames": 4
+  },
+  "resident_her_cardigan_walk": {
+    "w": 136,
+    "h": 275,
+    "frames": 4
+  },
+  "resident_her_overalls_walk": {
+    "w": 138,
+    "h": 275,
+    "frames": 4
+  },
+  "resident_her_pajamas_walk": {
+    "w": 144,
     "h": 275,
     "frames": 4
   },

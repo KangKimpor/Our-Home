@@ -92,7 +92,7 @@ export type PetId = (typeof PET_CHOICES.optionIds)[number];
 
 /** Valid outfit ids per resident (visual data lives in `characters.ts`). */
 export const OUTFIT_CHOICES = {
-  her: { defaultId: 'dress', optionIds: ['dress', 'badminton', 'capri'] },
+  her: { defaultId: 'dress', optionIds: ['dress', 'badminton', 'capri', 'cardigan', 'overalls', 'pajamas'] },
   him: { defaultId: 'casual', optionIds: ['casual', 'sweater', 'badminton', 'hoodie'] },
 } as const satisfies Record<string, ChoiceSet>;
 export type ResidentId = keyof typeof OUTFIT_CHOICES;
